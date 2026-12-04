@@ -98,6 +98,7 @@ header p { margin: 0; color: var(--muted); text-wrap: pretty }
 .hit { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; padding: 9px 0 8px; text-decoration: none; color: var(--ink) }
 .hit:hover .hw { color: var(--c) }
 .hit .hw { font-weight: 700; font-size: 1.06rem; line-height: 1.45 }
+.hit .hw.none { font-weight: 500; color: var(--muted) }
 .hit .rd { color: var(--muted); font-size: .88rem; margin-left: 8px; font-weight: 400 }
 .hit .where { grid-column: 2; grid-row: 1; font-size: .82rem; color: var(--c); white-space: nowrap; align-self: start; padding-top: 3px }
 .hit .gl { grid-column: 1 / -1; line-height: 1.55 }
@@ -155,8 +156,9 @@ details.ch .hits { margin: 0 0 6px 3.2em }
   <p><b>띄어쓰기</b> 한국어로 붙여 쓴 말은 띄어 쓴 풀이도 찾습니다(「법률행위」는 「법률 행위」를 찾습니다). 풀이에서 쉼표·쌍반점·가운뎃점·괄호 같은 부호로 나뉜 한 토막 전체와 같으면 띄어쓰기가 달라도 찾습니다. 토막 전체가 아닐 때는 낱말 사이를 넘어 걸치는 낱말마다 두 글자 이상이어야 합니다(「손해배상(금)」처럼 낱말에 붙은 한 글자 괄호 덧말은 「배상금」으로도 찾습니다). 앞말에서 「미·비·불·부·무·반」 한 글자만 뗀 꼴로는 잇지 않습니다(「비공개 심리」는 「공개심리」로 찾지 못합니다). 그래서 「주법원」으로는 풀이 가운데 있는 「주 법원」을 찾지 못합니다. 그럴 때는 풀이에 적힌 대로 「주 법원」이라고 띄어 쓰면 찾습니다. 쉼표·쌍반점·줄표나 띄어 쓴 가운뎃점으로 나뉜 서로 다른 풀이는 이어 찾지 않습니다(「사실; 행위」는 「사실행위」로 찾지 못합니다).</p>
   <p><b>「한국이라면?」 줄</b> 번역어가 아닙니다. 책이 그 표제어와 견준 한국 쪽 대응입니다. 대개 한국 조문이나 제도의 이름이고, 책에 따라 문형·호칭이나 소리의 대응인 칸도 있습니다. 「＝」 같다 · 「≠」 같아 보이는데 다르다 · 「＋」 한쪽에만 있다(일본어판은 「한국에 없는 것」). 판정의 기준은 책마다 다릅니다. 대부분 조문 문언을 견준 것이고, 라틴어판은 제도를 견주며, 학설에 기댄 칸과 한국 조문을 대조하지 않은 칸은 책이 그렇게 밝혀 두었습니다. 무엇이 다른지는 책의 그 표제어에 적혀 있습니다. 영어판에는 표제어마다 붙는 이 칸이 없습니다.</p>
   <p><b>조문으로 찾기</b> 「민법 제750조」처럼 조문 꼴로 넣으면 「한국이라면?」 칸이 그 조문을 든 표제어를 찾습니다. 「제」는 빼도 되고, 법 이름을 빼면 모든 법의 그 조를 찾습니다. 법 이름은 온전히 적거나, 이름의 일부를 네 글자 이상 적습니다. 「민소법」 같은 준말로는 찾지 못합니다(「헌법」과 「대한민국헌법」은 같게 봅니다). 항까지 넣으면 그 항을 든 칸과 항 없이 조만 든 칸이 나옵니다. 조문 뒤에 다른 말을 붙이거나 조문을 둘 이상 적으면 조문으로 찾지 않습니다.</p>
+  <p><b>보충 어휘</b> 장 번호 자리에 「보충」이라고 적힌 줄은 장의 표제어가 아니라 그 책 부록 「보충 어휘」의 줄입니다. 다른 언어판과 견줄 수 있게 고른 기본 개념을 실었고, 대응어는 그 나라 법령 원문에서 확인한 꼴입니다. 그 나라 법령에 해당하는 제도나 구별이 없다고 책이 적은 줄은 표제어 자리에 「없음」이 나옵니다. 점수와 별 수가 같으면 장 표제어 아래에 놓입니다. 부록이 있는 책은 아래 표의 분량 칸에 줄 수를 적었습니다.</p>
   <p><b>색인</b> 새로 쓴 풀이는 없습니다. 모든 줄은 각 언어판 공개 화면본에서 기계로 뽑은 것이고, 판이 오르면 다시 만듭니다. 색인을 만든 날은 <span id="built"></span>입니다.</p>
-  <table id="editions"><caption>언어판별 판 표기와 분량</caption><thead><tr><th scope="col">언어</th><th scope="col">책</th><th scope="col">판</th><th scope="col">장 · 표제어</th></tr></thead><tbody id="edrows"></tbody></table>
+  <table id="editions"><caption>언어판별 판 표기와 분량</caption><thead><tr><th scope="col">언어</th><th scope="col">책</th><th scope="col">판</th><th scope="col">장 · 표제어 · 보충 어휘</th></tr></thead><tbody id="edrows"></tbody></table>
 </div>
 </main>
 
@@ -313,9 +315,9 @@ function gluehit(pairs, q) {
 let BOOKS = [], ROWS = [], state = { q: '', lang: '' }, open = new Set();
 
 function prep(r, i) {
-  const [b, ch, id, hw, gloss, rd, alt, stars, m, kt, kl] = r;
+  const [b, ch, id, hw, gloss, rd, alt, stars, m, kt, kl, cid] = r;
   const fh = fold(hw), fg = fold(gloss), fr = fold(rd + ' | ' + alt), fk = fold(kt);
-  return { i, b, ch, id, hw, gloss, rd, stars, m, kt, kl,
+  return { i, b, ch, id, hw, gloss, rd, stars, m, kt, kl, cid: cid || '', sup: ch === 'I', none: ch === 'I' && !hw,   // sup: 부록 「보충 어휘」의 줄, none: 그 가운데 대응어가 없는 줄
     hr: lower(hw), ht: tight(fh), hp: parts(fh, SEG), hs: spaced(fh), hw_: parts(fh, WORD), hS: segwords(fh), hG: glued(fh),
     rp: parts(fr, SEG), rs: spaced(fr), rw: parts(fr, WORD), rdf: fold(lower(rd)),
     rW: [rd, alt].flatMap(c => fold(c).split(SEG).map(x => parts(x, WORD))).filter(a => a.length),
@@ -363,6 +365,7 @@ function scorer(q) {
 function href(r) {
   const b = BOOKS[r.b];
   const base = /^https?:/.test(b.url) ? b.url : '../' + b.url;
+  if (r.sup) return base + '#sup-' + r.id;
   if (b.link === 'ch') return base + '#ch' + r.ch;
   if (b.link === 'ch:e') return base + '#ch' + r.ch + ':e-' + r.id;
   return base + '#ch' + r.ch + '-' + r.id;
@@ -372,10 +375,10 @@ function hit(r, withChapter) {
   const b = BOOKS[r.b], li = el('li'), a = el('a', 'hit');
   a.href = href(r);
   const head = el('span');
-  const hw = el('span', 'hw', r.hw); hw.lang = BCP[b.code] || b.code; head.append(hw);
+  const hw = el('span', r.none ? 'hw none' : 'hw', r.none ? '없음' : r.hw); if (!r.none) hw.lang = BCP[b.code] || b.code; head.append(hw);
   if (r.rd) { const rd = el('span', 'rd', r.rd); if (RDLANG[b.code]) rd.lang = RDLANG[b.code]; head.append(rd); }
   a.append(head);
-  if (withChapter) a.append(el('span', 'where', r.ch + '장'));
+  if (withChapter) a.append(el('span', 'where', r.sup ? '보충' : r.ch + '장'));
   a.append(el('span', 'gl', r.gloss));
   if (r.kt) {
     const k = el('span', 'kr'); k.append(el('b', null, '한국이라면? '));
@@ -383,7 +386,7 @@ function hit(r, withChapter) {
     k.append(r.kt + (r.kl ? ' · ' + r.kl : ''));
     a.append(k);
   }
-  if (withChapter) { const c = b.chapters.find(c => c[0] === r.ch); if (c) a.title = r.ch + '장 · ' + c[1]; }
+  if (withChapter) { const c = b.chapters.find(c => c[0] === r.ch); if (c) a.title = r.ch + '장 · ' + c[1]; else if (r.sup) a.title = '부록 · 보충 어휘'; }
   li.append(a); return li;
 }
 
@@ -394,6 +397,15 @@ function groupHead(b, countText) {
   h.append(el('small', null, countText));
   g.append(h);
   return g;
+}
+
+// 언어별로 먼저 보여 주는 줄 수. 부록 줄이 끼어도 장 표제어는 부록이 없을 때 보이던 만큼 그대로 보인다
+function firstCut(a) {
+  if (a.length <= TOP + 1) return a.length;
+  const nc = a.reduce((n, [, r]) => n + (r.sup ? 0 : 1), 0), kc = nc <= TOP + 1 ? nc : TOP;
+  let cut = TOP;
+  for (let i = 0, c = 0; c < kc; i++) if (!a[i][1].sup && ++c === kc) cut = Math.max(cut, i + 1);
+  return a.length - cut <= 1 ? a.length : cut;
 }
 
 function renderSearch(sc) {
@@ -411,13 +423,13 @@ function renderSearch(sc) {
     const g = groupHead(b, a.length + '개');
     if (b.link === 'ch') g.append(el('p', 'nodeep', '이 책은 표제어가 든 장의 첫머리로 열립니다.'));
     const ul = el('ul', 'hits'); g.append(ul);
-    const all = state.lang === b.code || open.has(b.code) || a.length <= TOP + 1;
-    (all ? a : a.slice(0, TOP)).forEach(([, r]) => ul.append(hit(r, true)));
+    const cut = state.lang === b.code || open.has(b.code) ? a.length : firstCut(a), all = cut === a.length;
+    a.slice(0, cut).forEach(([, r]) => ul.append(hit(r, true)));
     if (!all) {
-      const btn = el('button', 'more', '＋ ' + (a.length - TOP) + '개 더 보기'); btn.type = 'button';
+      const btn = el('button', 'more', '＋ ' + (a.length - cut) + '개 더 보기'); btn.type = 'button';
       btn.onclick = () => {   // 다시 그리면 단추가 없어지므로, 새로 펼쳐진 첫 줄로 초점을 옮긴다
         open.add(b.code); render();
-        const a = document.querySelectorAll('#out .group.L-' + b.code + ' .hit')[TOP]; if (a) a.focus();
+        const a = document.querySelectorAll('#out .group.L-' + b.code + ' .hit')[cut]; if (a) a.focus();
       };
       g.append(btn);
     }
@@ -429,11 +441,12 @@ function renderBrowse() {
   const out = $('out'); out.textContent = '';
   setChips(null);
   if (!state.lang) {
-    $('status').textContent = BOOKS.length + '개 언어 · ' + BOOKS.reduce((n, b) => n + b.chapters.length, 0) + '장 · 표제어 ' + ROWS.length.toLocaleString('en-US') + '개. 찾을 말을 넣거나, 언어를 골라 장별 표제어를 펼쳐 보십시오.';
+    const nSup = ROWS.filter(r => r.sup).length;
+    $('status').textContent = BOOKS.length + '개 언어 · ' + BOOKS.reduce((n, b) => n + b.chapters.length, 0) + '장 · 표제어 ' + (ROWS.length - nSup).toLocaleString('en-US') + '개' + (nSup ? ' · 보충 어휘 ' + nSup + '줄' : '') + '. 찾을 말을 넣거나, 언어를 골라 장별 표제어를 펼쳐 보십시오.' + (nSup ? ' 부록이 있는 언어판은 부록도 펼쳐 볼 수 있습니다.' : '');
     return;
   }
   const bi = BOOKS.findIndex(b => b.code === state.lang), b = BOOKS[bi];
-  $('status').textContent = b.name + ' — ' + b.chapters.length + '장 · 표제어 ' + b.n + '개. 장을 누르면 표제어가 펼쳐집니다.';
+  $('status').textContent = b.name + ' — ' + b.chapters.length + '장 · 표제어 ' + b.n + '개' + (b.supp ? ' · 보충 어휘 ' + b.supp + '줄. 장이나 부록을 누르면 그 안의 줄이 펼쳐집니다.' : '. 장을 누르면 표제어가 펼쳐집니다.');
   const g = groupHead(b, b.sub + ' · ' + b.edition);
   for (const [num, title, ftitle] of b.chapters) {
     const rows = ROWS.filter(r => r.b === bi && r.ch === num);
@@ -442,6 +455,13 @@ function renderBrowse() {
     const t = el('span', 't', title); if (ftitle) { const f = el('small', null, ftitle); f.lang = BCP[b.code] || b.code; t.append(f); }
     s.append(t, el('span', 'n', rows.length + '개')); d.append(s);
     d.addEventListener('toggle', () => { if (d.open && !d.querySelector('ul')) { const ul = el('ul', 'hits'); rows.forEach(r => ul.append(hit(r, false))); d.append(ul); } });
+    g.append(d);
+  }
+  const sup = ROWS.filter(r => r.b === bi && r.sup);   // 부록 「보충 어휘」 — 장 뒤에 한 묶음으로
+  if (sup.length) {
+    const d = el('details', 'ch'), s = el('summary');
+    s.append(el('span', 'no', '부록'), el('span', 't', '보충 어휘'), el('span', 'n', sup.length + '줄')); d.append(s);
+    d.addEventListener('toggle', () => { if (d.open && !d.querySelector('ul')) { const ul = el('ul', 'hits'); sup.forEach(r => ul.append(hit(r, false))); d.append(ul); } });
     g.append(d);
   }
   out.append(g);
@@ -474,7 +494,7 @@ function start(data) {
   for (const w of EXAMPLES) { const b = el('button', null, w); b.type = 'button'; b.onclick = () => { $('q').value = w; state.q = w; open.clear(); render(); $('q').focus(); }; eg.append(b); }
   $('built').textContent = data.built.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1. $2. $3.');
   const tb = $('edrows');
-  for (const b of BOOKS) { const tr = el('tr'); tr.append(el('td', null, b.name), el('td', null, b.title), el('td', null, b.edition), el('td', null, b.chapters.length + '장 · ' + b.n + '개')); tr.children[1].lang = BCP[b.code] || b.code; tb.append(tr); }
+  for (const b of BOOKS) { const tr = el('tr'); tr.append(el('td', null, b.name), el('td', null, b.title), el('td', null, b.edition), el('td', null, b.chapters.length + '장 · ' + b.n + '개' + (b.supp ? ' · 보충 ' + b.supp + '줄' : ''))); tr.children[1].lang = BCP[b.code] || b.code; tb.append(tr); }
   $('about').hidden = false;
   const p = new URLSearchParams(location.search);
   state.q = p.get('q') || ''; state.lang = BOOKS.some(b => b.code === p.get('lang')) ? p.get('lang') : '';
